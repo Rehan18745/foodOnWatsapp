@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - New Food Factory</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #fff8f0;
+        }
+
+        header {
+            background: #c1121f;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        h2.section-title {
+            color: #c1121f;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .menu-card {
+            display: flex;
+            flex-direction: column;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .menu-info {
+            padding: 15px;
+        }
+
+        .menu-info h4 {
+            margin: 0;
+            color: #c1121f;
+        }
+
+        .menu-info p {
+            margin: 5px 0 10px 0;
+            font-weight: bold;
+        }
+
+        .order-btn {
+            background: #25D366;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h2>New Food Factory</h2>
+        <nav>
+            <a href="food.html">Home</a>
+            <a href="menu3.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Soups -->
+    <section>
+        <h2 class="section-title">Soups</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/hot_sour_veg.jpg" alt="Hot & Sour Soup Veg">
+                <div class="menu-info">
+                    <h4>Hot & Sour Soup (Veg)</h4>
+                    <p>₹90</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Hot%20&%20Sour%20Soup%20Veg"><button
+                            class="order-btn">Order on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/hot_sour_nonveg.jpg" alt="Hot & Sour Soup Non Veg">
+                <div class="menu-info">
+                    <h4>Hot & Sour Soup (Non Veg)</h4>
+                    <p>₹120</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Hot%20&%20Sour%20Soup%20Non%20Veg"><button
+                            class="order-btn">Order on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/sweet_corn_veg.jpg" alt="Sweet Corn Soup Veg">
+                <div class="menu-info">
+                    <h4>Sweet Corn Soup (Veg)</h4>
+                    <p>₹90</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Sweet%20Corn%20Soup%20Veg"><button
+                            class="order-btn">Order on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/sweet_corn_nonveg.jpg" alt="Sweet Corn Soup Non Veg">
+                <div class="menu-info">
+                    <h4>Sweet Corn Soup (Non Veg)</h4>
+                    <p>₹120</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Sweet%20Corn%20Soup%20Non%20Veg"><button
+                            class="order-btn">Order on WhatsApp</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Veg Starters -->
+    <section>
+        <h2 class="section-title">Veg Starters</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/paneer_pakora.jpg" alt="Paneer Pakora">
+                <div class="menu-info">
+                    <h4>Paneer Pakora (6 pcs)</h4>
+                    <p>₹160</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Paneer%20Pakora"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/crispy_babycorn.jpg" alt="Crispy Chilli Baby Corn">
+                <div class="menu-info">
+                    <h4>Crispy Chilli Baby Corn</h4>
+                    <p>₹180</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Crispy%20Chilli%20Baby Corn"><button
+                            class="order-btn">Order on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/veg_pakora.jpg" alt="Veg Pakora">
+                <div class="menu-info">
+                    <h4>Veg Pakora</h4>
+                    <p>₹120</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Veg%20Pakora"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/onion_pakora.jpg" alt="Onion Pakora">
+                <div class="menu-info">
+                    <h4>Onion Pakora</h4>
+                    <p>₹120</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Onion%20Pakora"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Non-Veg Starters -->
+    <section>
+        <h2 class="section-title">Non-Veg Starters</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/chicken_pakora.jpg" alt="Chicken Pakora">
+                <div class="menu-info">
+                    <h4>Chicken Pakora (6 pcs)</h4>
+                    <p>₹160</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Chicken%20Pakora"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/chicken_lollipop.jpg" alt="Chicken Lollipop">
+                <div class="menu-info">
+                    <h4>Chicken Lollipop (6 pcs)</h4>
+                    <p>₹200</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Chicken%20Lollipop"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/fish_finger.jpg" alt="Fish Finger">
+                <div class="menu-info">
+                    <h4>Fish Finger (6 pcs)</h4>
+                    <p>₹220</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Fish%20Finger"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chinese Veg -->
+    <section>
+        <h2 class="section-title">Chinese Veg</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/veg_manchurian.jpg" alt="Veg Manchurian">
+                <div class="menu-info">
+                    <h4>Veg Manchurian</h4>
+                    <p>₹150</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Veg%20Manchurian"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/paneer_chilli.jpg" alt="Paneer Chilli">
+                <div class="menu-info">
+                    <h4>Paneer Chilli</h4>
+                    <p>₹170</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Paneer%20Chilli"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/mushroom_chilli.jpg" alt="Mushroom Chilli">
+                <div class="menu-info">
+                    <h4>Mushroom Chilli</h4>
+                    <p>₹200</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Mushroom%20Chilli"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chinese Non-Veg -->
+    <section>
+        <h2 class="section-title">Chinese Non-Veg</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/chilli_chicken.jpg" alt="Chilli Chicken">
+                <div class="menu-info">
+                    <h4>Chilli Chicken</h4>
+                    <p>₹180</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Chilli%20Chicken"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/crispy_chicken.jpg" alt="Crispy Chicken">
+                <div class="menu-info">
+                    <h4>Crispy Chicken</h4>
+                    <p>₹200</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Crispy%20Chicken"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/chicken_salt_pepper.jpg" alt="Chicken Salt & Pepper">
+                <div class="menu-info">
+                    <h4>Chicken Salt & Pepper</h4>
+                    <p>₹200</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Chicken%20Salt%20&%20Pepper"><button
+                            class="order-btn">Order on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/chicken_65.jpg" alt="Chicken 65">
+                <div class="menu-info">
+                    <h4>Chicken 65</h4>
+                    <p>₹200</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Chicken%2065"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/fish_chilli.jpg" alt="Fish Chilli">
+                <div class="menu-info">
+                    <h4>Fish Chilli</h4>
+                    <p>₹240</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Fish%20Chilli"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rice Section -->
+    <section>
+        <h2 class="section-title">Rice</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/steam_rice.jpg" alt="Steam Rice">
+                <div class="menu-info">
+                    <h4>Steam Rice</h4>
+                    <p>₹70</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Steam%20Rice"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/jeera_rice.jpg" alt="Jeera Rice">
+                <div class="menu-info">
+                    <h4>Jeera Rice</h4>
+                    <p>₹90</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Jeera%20Rice"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/veg_fried_rice.jpg" alt="Veg Fried Rice">
+                <div class="menu-info">
+                    <h4>Veg Fried Rice</h4>
+                    <p>₹100</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Veg%20Fried%20Rice"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/egg_fried_rice.jpg" alt="Egg Fried Rice">
+                <div class="menu-info">
+                    <h4>Egg Fried Rice</h4>
+                    <p>₹110</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Egg%20Fried%20Rice"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/chicken_fried_rice.jpg" alt="Chicken Fried Rice">
+                <div class="menu-info">
+                    <h4>Chicken Fried Rice</h4>
+                    <p>₹130</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Chicken%20Fried%20Rice"><button
+                            class="order-btn">Order on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/mixed_fried_rice.jpg" alt="Mixed Fried Rice">
+                <div class="menu-info">
+                    <h4>Mixed Fried Rice</h4>
+                    <p>₹160</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Mixed%20Fried%20Rice"><button
+                            class="order-btn">Order on WhatsApp</button></a>
+                </div>
+            </div>
+    </section>
+
+    <!-- Biryani Section -->
+    <section>
+        <h2 class="section-title">Biryani</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/aloo_biryani.jpg" alt="Aloo Biryani">
+                <div class="menu-info">
+                    <h4>Aloo Biryani</h4>
+                    <p>₹70</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Aloo%20Biryani"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/egg_biryani.jpg" alt="Egg Biryani">
+                <div class="menu-info">
+                    <h4>Egg Biryani</h4>
+                    <p>₹90</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Egg%20Biryani"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/chicken_biryani.jpg" alt="Chicken Biryani">
+                <div class="menu-info">
+                    <h4>Chicken Biryani</h4>
+                    <p>₹100</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Chicken%20Biryani"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/egg_chicken_biryani.jpg" alt="Egg Chicken Biryani">
+                <div class="menu-info">
+                    <h4>Egg Chicken Biryani</h4>
+                    <p>₹110</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Egg%20Chicken%20Biryani"><button
+                            class="order-btn">Order on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/mutton_biryani.jpg" alt="Mutton Biryani">
+                <div class="menu-info">
+                    <h4>Mutton Biryani</h4>
+                    <p>₹160</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Mutton%20Biryani"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Noodles Section -->
+    <section>
+        <h2 class="section-title">Noodles</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/veg_noodles.jpg" alt="Veg Noodles">
+                <div class="menu-info">
+                    <h4>Veg Noodles</h4>
+                    <p>₹100</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Veg%20Noodles"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/egg_noodles.jpg" alt="Egg Noodles">
+                <div class="menu-info">
+                    <h4>Egg Noodles</h4>
+                    <p>₹110</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Egg%20Noodles"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/chicken_noodles.jpg" alt="Chicken Noodles">
+                <div class="menu-info">
+                    <h4>Chicken Noodles</h4>
+                    <p>₹130</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Chicken%20Noodles"><button class="order-btn">Order
+                            on WhatsApp</button></a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/mixed_noodles.jpg" alt="Mixed Noodles">
+                <div class="menu-info">
+                    <h4>Mixed Noodles</h4>
+                    <p>₹160</p>
+                    <a href="https://wa.me/919382815348?text=Order%20Mixed%20Noodles"><button class="order-btn">Order on
+                            WhatsApp</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
